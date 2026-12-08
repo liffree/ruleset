@@ -1,0 +1,93 @@
+# # Futu
+# DOMAIN-SUFFIX,futunn.com,Proxy
+# DOMAIN-SUFFIX,moomoo.com,Proxy
+# DOMAIN-SUFFIX,futuhk.com,Proxy
+# DOMAIN-SUFFIX,futuapi.com,Proxy
+# # APPLE TV F1
+DOMAIN,play-edge.itunes.apple.com,US
+DOMAIN,known-issues.apple.com,US
+DOMAIN,hls-amt.itunes.apple.com,US
+DOMAIN,linear.tv.apple.com,US
+# # 通用
+DOMAIN-SUFFIX,*.figma.com,Proxy
+DOMAIN-SUFFIX,eastmoney.com,DIRECT
+DOMAIN-SUFFIX,cninfo.com.cn,DIRECT
+DOMAIN-SUFFIX,esignal.com,Proxy // tradingview申请数据协议
+DOMAIN-SUFFIX,maj-soul.com,Proxy //雀魂
+DOMAIN-SUFFIX,youtube.com,US
+DOMAIN,gemini.google.com,US
+DOMAIN-SUFFIX,google.com,US
+DOMAIN-SUFFIX,ultramobile.com,US
+DOMAIN-SUFFIX,booking.com,US
+DOMAIN-SUFFIX,tlscontact.com,DIRECT //法签
+# DOMAIN-SUFFIX,aod.itunes.apple.com,Proxy // apple music
+DOMAIN-SUFFIX,v2ex.com,Proxy
+DOMAIN-SUFFIX,musicenc.com,Proxy
+DOMAIN-SUFFIX,newlearner.site,Proxy
+DOMAIN-SUFFIX,twitter.com,Proxy
+DOMAIN-SUFFIX,x.com,Proxy
+DOMAIN-SUFFIX,api.telegram.org,Proxy
+# AI
+DOMAIN-SUFFIX,grok.com,ChatGPT
+DOMAIN-SUFFIX,chatgpt.com,ChatGPT
+DOMAIN-SUFFIX,openai.com,ChatGPT
+DOMAIN-SUFFIX,generativelanguage.googleapis.com,ChatGPT
+DOMAIN-SUFFIX,ai-proxy.chatwise.app,ChatGPT
+DOMAIN-SUFFIX,sentry.io,ChatGPT
+DOMAIN-SUFFIX,identrust.com,ChatGPT
+DOMAIN-SUFFIX,auth0.com,ChatGPT
+DOMAIN,static.metafi.codefi.network,ChatGPT
+DOMAIN-SUFFIX,bing.com,ChatGPT
+DOMAIN,nexus-websocket-a.intercom.io,ChatGPT
+DOMAIN,api-iam.intercom.io,ChatGPT
+DOMAIN-SUFFIX,statsigapi.net,ChatGPT
+DOMAIN-SUFFIX,api.openai.com,ChatGPT
+DOMAIN-SUFFIX,pay.openai.com,ChatGPT
+DOMAIN-SUFFIX,claude.ai,ChatGPT
+DOMAIN-SUFFIX,anthropic.com,ChatGPT
+DOMAIN-SUFFIX,perplexity.ai,ChatGPT
+DOMAIN-SUFFIX,x.ai,ChatGPT
+# # trade
+# DOMAIN-SUFFIX,stripe.com,US
+DOMAIN-SUFFIX,hsbc.com.hk,DIRECT // Added for: cdnbc-wup.hsbc.com.hk:443
+DOMAIN-SUFFIX,ibkr.com,Proxy
+DOMAIN-SUFFIX,interactivebrokers.com,US
+DOMAIN-SUFFIX,tradingview.com,Proxy
+DOMAIN-SUFFIX,okx.com,Proxy
+DOMAIN-SUFFIX,paypal.com,US
+# DOMAIN-SUFFIX,bybit.com,JP
+# # media
+DOMAIN-SUFFIX,adobe.com,Proxy
+DOMAIN-SUFFIX,netflix.com,ChatGPT
+DOMAIN-SUFFIX,nflxvideo.net,ChatGPT
+DOMAIN-SUFFIX,1lib.org,Proxy
+DOMAIN-SUFFIX,pandora.com,US
+DOMAIN-SUFFIX,freenom.com,US
+DOMAIN-SUFFIX,pinterest.com,Proxy
+DOMAIN-SUFFIX,netflix.com,US
+DOMAIN-SUFFIX,nflxvideo.net,US
+DOMAIN-SUFFIX,ecombdapi.com,DIRECT // Added for: lianmengapi5-core-lq.ecombdapi.com:443
+DOMAIN-SUFFIX,18comic.vip,Proxy // Added for webpage: https://18comic.vip/
+DOMAIN-SUFFIX,myfreemp3music.com,Proxy // Added for webpage: https://myfreemp3music.com/
+DOMAIN-SUFFIX,1lib.org,Proxy
+DOMAIN-SUFFIX,bing.com,US
+DOMAIN-SUFFIX,youtube.com,US
+# # others
+DOMAIN-SUFFIX,vueling.com,US
+# DOMAIN-SUFFIX,news-events.apple.com,Proxy
+# DOMAIN-SUFFIX,news-edge.apple.com,Proxy
+# DOMAIN-SUFFIX,apple.comscoreresearch.com,Proxy
+# DOMAIN-SUFFIX,play.itunes.apple.com,Proxy
+# DOMAIN-SUFFIX,play-cdn.itunes-apple.com.akadns.net,Proxy
+DOMAIN,reserve-prime.apple.com,DIRECT
+DOMAIN,pes20-x64-gate.cs.konami.net,Proxy
+DOMAIN,guzzoni.apple.com,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+# # set
+RULE-SET,https://raw.githubusercontent.com/Arthur-vx/broker-rules/main/rule/Shadowrocket/Broker/Broker.list,Proxy
+RULE-SET,https://raw.githubusercontent.com/forecho/broker-rules/master/rule/Surge/Broker.list,Proxy
+RULE-SET,SYSTEM,DIRECT
+RULE-SET,LAN,DIRECT
+# 最终规则
+GEOIP,CN,DIRECT
+FINAL,Proxy,dns-failed

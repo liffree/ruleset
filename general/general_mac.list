@@ -1,0 +1,11 @@
+# # Process
+PROCESS-NAME,/Applications/Z-Library.app/Contents/MacOS/Z-Library,Proxy
+PROCESS-NAME,/Applications/Alfred.app/Contents/MacOS/Alfred,Proxy
+PROCESS-NAME,/private/var/folders/xh/f4f9h4d975dg9_hkv9tpjbs00000gn/T/AppTranslocation/EFE37819-641D-4716-B006-425A28678D71/d/Claude.app/Contents/MacOS/Claude,ChatGPT
+PROCESS-NAME,/Applications/Perplexity.app/Contents/MacOS/Perplexity,Proxy
+#PROCESS-NAME,/Applications/ChatGPT.app/Contents/MacOS/ChatGPT,ChatGPT,"notification-text=\"AI-PROXY\""
+USER-AGENT,App%20Store*,DIRECT
+USER-AGENT,MacAppStore*,DIRECT
+USER-AGENT,%E8%BD%AF%E4%BB%B6%E6%9B%B4%E6%96%B0*,DIRECT
+# # Direct
+PROCESS-NAME,/Applications/邮件.app/Contents/MacOS/Mail,DIRECT
