@@ -2,11 +2,5 @@
 DOMAIN-SUFFIX,cdnhsbcrhostorage.azureedge.net,Proxy // Added for: cdnhsbcrhostorage.azureedge.net:443
 DOMAIN-SUFFIX,hsbc.com.hk,Proxy // Added for: www.redhotoffers.hsbc.com.hk:443
 DOMAIN-SUFFIX,hsbc.com.hk,DIRECT // Added for: cdnbc-wup.hsbc.com.hk:443
-# # APPLE TV F1
-DOMAIN,play-edge.itunes.apple.com,US
-DOMAIN,known-issues.apple.com,US
-DOMAIN,hls-amt.itunes.apple.com,US
-DOMAIN,linear.tv.apple.com,US
-# # 通用
 # USER-AGENT,com.google.GoogleMobile,CELLULAR-ONLY
 USER-AGENT,WikiLinks,Proxy
